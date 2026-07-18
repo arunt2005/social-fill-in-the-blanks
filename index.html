@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Social Science - Fill in the blanks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <!--  <div class="nav-container">
+        <a href="#" class="home-btn">Home</a>
+        <a href="#" class="part1-btn">Part 1</a>
+        <a href="#" class="part2-btn">Part 2</a>
+        <a href="#" class="part3-btn">Part 3</a>
+        <a href="#" class="part4-btn">Part 4</a>
+    </div> -->
+
+    <div class="quiz-container">
+        <h1>Social Science</h1>
+        <!-- <p class="instructions">Fill in the blanks by typing one letter per box.</p> -->
+        
+        <form id="quiz-form" autocomplete="off" onsubmit="event.preventDefault();"></form>
+
+        <div class="btn-container">
+            <button type="button" onclick="checkAnswers()">Submit Answers</button>
+        </div>
+
+        <div id="score-display"></div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
